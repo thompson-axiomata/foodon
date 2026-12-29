@@ -1,8 +1,12 @@
-## FoodOn · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> FoodOn · Independent study guide
 
 [Explore FoodOn in WebVOWL](https://webvowl.thompsonaxiomata.com/#foodon-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/foodon/) · [Publisher resource](https://obofoundry.org/ontology/foodon.html)
 
 2026-09-20 · FoodOn developers. Release OWL, including its merged imports. [Publisher download](https://raw.githubusercontent.com/FoodOntology/foodon/81363ed8de075aa125931fb05b0f8f999704bb37/foodon.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="FoodOn architecture: top level, reused ontologies, domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/foodon/"><img src="https://raw.githubusercontent.com/thompson-axiomata/foodon/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of FoodOn, 32 of its best-connected classes"></a></p>
 
