@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1319" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">FoodOn architecture</title>
+<desc id="d">Top level: Continuants; Reused ontologies: NCBI Taxonomy, ChEBI chemicals, Nutrition (CDNO), Gazetteer, PATO qualities, Plant Ontology; Domain: food material, organism material, vegetable-producing plant, fruit-producing plant, food contact material, plant by taxonomy, food datum, spice or flavor-producing plant</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">FoodOn</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Food from source organism to product and process</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">39,496 classes · 66 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Basic Formal Ontology,</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">ISO/IEC 21838-2</text>
+<rect x="24" y="354.0" width="1710.0" height="385.0" rx="16" fill="#e6f0f4"/><rect x="24" y="354.0" width="6" height="385.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="388.0" font-size="18" fill="#23617a" font-weight="700">Reused ontologies</text>
+<text x="46.0" y="411.0" font-size="13" fill="#4c5d69" font-weight="400">Terms imported from other</text>
+<text x="46.0" y="429.0" font-size="13" fill="#4c5d69" font-weight="400">OBO projects</text>
+<rect x="24" y="820.0" width="1710.0" height="385.0" rx="16" fill="#e2f3f1"/><rect x="24" y="820.0" width="6" height="385.0" rx="3" fill="#008881"/>
+<text x="46.0" y="854.0" font-size="18" fill="#008881" font-weight="700">Domain</text>
+<text x="46.0" y="877.0" font-size="13" fill="#4c5d69" font-weight="400">Main branches defined here</text>
+<path d="M662.0 486.0L662.0 507.2Q662.0 516.2 671.0 516.2L965.0 516.2Q974.0 516.2 974.0 507.2L974.0 486.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1010.0 486.0L1010.0 511.2Q1010.0 516.2 1005.0 516.2L1005.0 516.2Q1000.0 516.2 1000.0 521.2L1000.0 607.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M791.0 952.0L791.0 1003.5Q791.0 1012.5 782.0 1012.5L452.0 1012.5Q443.0 1012.5 443.0 1003.5L443.0 952.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1165.0 840.0L1165.0 788.5Q1165.0 779.5 1174.0 779.5L1349.0 779.5Q1358.0 779.5 1358.0 770.5L1358.0 719.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 840.0L1549.0 788.5Q1549.0 779.5 1540.0 779.5L1367.0 779.5Q1358.0 779.5 1358.0 770.5L1358.0 719.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1183.0 1073.0L1183.0 991.2Q1183.0 982.2 1192.0 982.2L1349.0 982.2Q1358.0 982.2 1358.0 973.2L1358.0 788.5Q1358.0 779.5 1358.0 770.5L1358.0 719.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 1073.0L1549.0 991.2Q1549.0 982.2 1540.0 982.2L1367.0 982.2Q1358.0 982.2 1358.0 973.2L1358.0 788.5Q1358.0 779.5 1358.0 770.5L1358.0 719.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M835.0 840.0L835.0 758.2Q835.0 749.2 826.0 749.2L818.0 749.2Q809.0 749.2 809.0 740.2L809.0 585.8Q809.0 576.8 818.0 576.8L1349.0 576.8Q1358.0 576.8 1358.0 567.8L1358.0 486.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 840.0L835.0 758.2Q835.0 749.2 826.0 749.2L818.0 749.2Q809.0 749.2 809.0 740.2L809.0 585.8Q809.0 576.8 818.0 576.8L1349.0 576.8Q1358.0 576.8 1358.0 567.8L1358.0 486.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 840.0L799.0 788.5Q799.0 779.5 808.0 779.5L983.0 779.5Q992.0 779.5 992.0 770.5L992.0 719.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 840.0L799.0 788.5Q799.0 779.5 808.0 779.5L983.0 779.5Q992.0 779.5 992.0 770.5L992.0 719.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M827.0 952.0L827.0 1003.5Q827.0 1012.5 836.0 1012.5L1184.0 1012.5Q1193.0 1012.5 1193.0 1003.5L1193.0 952.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M827.0 952.0L827.0 1003.5Q827.0 1012.5 836.0 1012.5L1184.0 1012.5Q1193.0 1012.5 1193.0 1003.5L1193.0 952.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M433.0 840.0L433.0 758.2Q433.0 749.2 442.0 749.2L465.0 749.2Q474.0 749.2 474.0 740.2L474.0 525.2Q474.0 516.2 483.0 516.2L581.0 516.2Q590.0 516.2 590.0 507.2L590.0 486.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M433.0 840.0L433.0 758.2Q433.0 749.2 442.0 749.2L465.0 749.2Q474.0 749.2 474.0 740.2L474.0 525.2Q474.0 516.2 483.0 516.2L581.0 516.2Q590.0 516.2 590.0 507.2L590.0 486.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M469.0 840.0L469.0 818.8Q469.0 809.8 478.0 809.8L1166.0 809.8Q1175.0 809.8 1175.0 800.8L1175.0 525.2Q1175.0 516.2 1184.0 516.2L1313.0 516.2Q1322.0 516.2 1322.0 507.2L1322.0 486.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M469.0 840.0L469.0 818.8Q469.0 809.8 478.0 809.8L1166.0 809.8Q1175.0 809.8 1175.0 800.8L1175.0 525.2Q1175.0 516.2 1184.0 516.2L1313.0 516.2Q1322.0 516.2 1322.0 507.2L1322.0 486.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M479.0 952.0L479.0 1033.8Q479.0 1042.8 488.0 1042.8L1148.0 1042.8Q1157.0 1042.8 1157.0 1033.8L1157.0 952.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M479.0 952.0L479.0 1033.8Q479.0 1042.8 488.0 1042.8L1148.0 1042.8Q1157.0 1042.8 1157.0 1033.8L1157.0 952.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M817.0 1073.0L817.0 991.2Q817.0 982.2 808.0 982.2L635.0 982.2Q626.0 982.2 626.0 973.2L626.0 758.2Q626.0 749.2 617.0 749.2L494.0 749.2Q485.0 749.2 485.0 740.2L485.0 555.5Q485.0 546.5 494.0 546.5L617.0 546.5Q626.0 546.5 626.0 537.5L626.0 486.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M817.0 1073.0L817.0 991.2Q817.0 982.2 808.0 982.2L635.0 982.2Q626.0 982.2 626.0 973.2L626.0 758.2Q626.0 749.2 617.0 749.2L494.0 749.2Q485.0 749.2 485.0 740.2L485.0 555.5Q485.0 546.5 494.0 546.5L617.0 546.5Q626.0 546.5 626.0 537.5L626.0 486.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M451.0 1073.0L451.0 991.2Q451.0 982.2 442.0 982.2L416.0 982.2Q407.0 982.2 407.0 973.2L407.0 952.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M451.0 1073.0L451.0 991.2Q451.0 982.2 442.0 982.2L416.0 982.2Q407.0 982.2 407.0 973.2L407.0 952.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1201.0 840.0L1201.0 756.8Q1201.0 749.2 1193.5 749.2L1193.5 749.2Q1186.0 749.2 1186.0 741.8L1186.0 555.5Q1186.0 546.5 1195.0 546.5L1385.0 546.5Q1394.0 546.5 1394.0 537.5L1394.0 486.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1201.0 840.0L1201.0 756.8Q1201.0 749.2 1193.5 749.2L1193.5 749.2Q1186.0 749.2 1186.0 741.8L1186.0 555.5Q1186.0 546.5 1195.0 546.5L1385.0 546.5Q1394.0 546.5 1394.0 537.5L1394.0 486.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1034.1" y="565.8" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1083.5" y="581.2" font-size="13" fill="#8a4315" text-anchor="middle">derives from</text>
+<rect x="849.5" y="768.5" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="895.5" y="784.0" font-size="13" fill="#8a4315" text-anchor="middle">has quality</text>
+<rect x="960.6" y="1001.5" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1010.0" y="1017.0" font-size="13" fill="#8a4315" text-anchor="middle">derives from</text>
+<rect x="496.4" y="505.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="532.0" y="520.8" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
+<rect x="772.6" y="798.8" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="822.0" y="814.2" font-size="13" fill="#8a4315" text-anchor="middle">derives from</text>
+<rect x="768.6" y="1031.8" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="818.0" y="1047.2" font-size="13" fill="#8a4315" text-anchor="middle">derives from</text>
+<rect x="672.1" y="971.2" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="721.5" y="986.8" font-size="13" fill="#8a4315" text-anchor="middle">derives from</text>
+<rect x="393.4" y="971.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="429.0" y="986.8" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
+<rect x="1240.6" y="535.5" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1290.0" y="551.0" font-size="13" fill="#8a4315" text-anchor="middle">derives from</text>
+<rect x="874.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M874.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="886.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuants</text>
+<text x="1098.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">6</text>
+<text x="886.0" y="250.0" font-size="13.5" fill="#19242d" >realizable entity</text>
+<rect x="1240.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="397.0" font-size="15" fill="#fff" font-weight="700">NCBI Taxonomy</text>
+<text x="1464.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5,284</text>
+<text x="1252.0" y="428.0" font-size="13.5" fill="#19242d" >Eukaryota</text>
+<text x="1252.0" y="449.0" font-size="13.5" fill="#19242d" >Bacteria</text>
+<rect x="508.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="397.0" font-size="15" fill="#fff" font-weight="700">ChEBI chemicals</text>
+<text x="732.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,734</text>
+<text x="520.0" y="428.0" font-size="13.5" fill="#19242d" >chemical entity</text>
+<text x="520.0" y="449.0" font-size="13.5" fill="#19242d" >chloride</text>
+<text x="520.0" y="470.0" font-size="13.5" fill="#19242d" >phenolic acid</text>
+<rect x="874.0" y="374.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 384.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="397.0" font-size="15" fill="#fff" font-weight="700">Nutrition (CDNO)</text>
+<text x="1098.0" y="397.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,139</text>
+<text x="886.0" y="428.0" font-size="13.5" fill="#19242d" >concentration of dietary chemica…</text>
+<text x="886.0" y="449.0" font-size="13.5" fill="#19242d" >dietary chemical component</text>
+<text x="886.0" y="470.0" font-size="13.5" fill="#19242d" >available carbohydrate</text>
+<rect x="508.0" y="607.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 617.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="630.0" font-size="15" fill="#fff" font-weight="700">Gazetteer</text>
+<text x="732.0" y="630.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">341</text>
+<text x="520.0" y="661.0" font-size="13.5" fill="#19242d" >continent</text>
+<text x="520.0" y="682.0" font-size="13.5" fill="#19242d" >Oceania</text>
+<text x="520.0" y="703.0" font-size="13.5" fill="#19242d" >Region (contiguous United States…</text>
+<rect x="874.0" y="607.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 617.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="630.0" font-size="15" fill="#fff" font-weight="700">PATO qualities</text>
+<text x="1098.0" y="630.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">235</text>
+<text x="886.0" y="661.0" font-size="13.5" fill="#19242d" >quality</text>
+<text x="886.0" y="682.0" font-size="13.5" fill="#19242d" >mass</text>
+<rect x="1240.0" y="607.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 617.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="630.0" font-size="15" fill="#fff" font-weight="700">Plant Ontology</text>
+<text x="1464.0" y="630.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">215</text>
+<text x="1252.0" y="661.0" font-size="13.5" fill="#19242d" >plant anatomical entity</text>
+<text x="1252.0" y="682.0" font-size="13.5" fill="#19242d" >plant structure development stage</text>
+<rect x="325.0" y="840.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 850.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="863.0" font-size="15" fill="#fff" font-weight="700">Food material</text>
+<text x="549.0" y="863.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">9,961</text>
+<text x="337.0" y="894.0" font-size="13.5" fill="#19242d" >agency food product type</text>
+<text x="337.0" y="915.0" font-size="13.5" fill="#19242d" >food product</text>
+<text x="337.0" y="936.0" font-size="13.5" fill="#19242d" >food material component</text>
+<rect x="691.0" y="840.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 850.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="863.0" font-size="15" fill="#fff" font-weight="700">Organism material</text>
+<text x="915.0" y="863.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">15,572</text>
+<text x="703.0" y="894.0" font-size="13.5" fill="#19242d" >animal material</text>
+<text x="703.0" y="915.0" font-size="13.5" fill="#19242d" >plant material</text>
+<text x="703.0" y="936.0" font-size="13.5" fill="#19242d" >organism piece</text>
+<rect x="1057.0" y="840.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 850.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="863.0" font-size="13" fill="#fff" font-weight="700">Vegetable-producing plant</text>
+<text x="1281.0" y="863.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">339</text>
+<text x="1069.0" y="894.0" font-size="13.5" fill="#19242d" >vegetable-producing plant, above…</text>
+<text x="1069.0" y="915.0" font-size="13.5" fill="#19242d" >vegetable-producing plant, root…</text>
+<text x="1069.0" y="936.0" font-size="13.5" fill="#19242d" >vegetable-producing plant, most…</text>
+<rect x="1423.0" y="840.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 850.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="863.0" font-size="15" fill="#fff" font-weight="700">Fruit-producing plant</text>
+<text x="1647.0" y="863.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">423</text>
+<text x="1435.0" y="894.0" font-size="13.5" fill="#19242d" >tropical or subtropical fruit pr…</text>
+<text x="1435.0" y="915.0" font-size="13.5" fill="#19242d" >berry plant</text>
+<text x="1435.0" y="936.0" font-size="13.5" fill="#19242d" >pome fruit plant</text>
+<rect x="691.0" y="1073.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 1083.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="1096.0" font-size="15" fill="#fff" font-weight="700">Food contact material</text>
+<text x="915.0" y="1096.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">379</text>
+<text x="703.0" y="1127.0" font-size="13.5" fill="#19242d" >food packaging</text>
+<text x="703.0" y="1148.0" font-size="13.5" fill="#19242d" >food product contact surface</text>
+<text x="703.0" y="1169.0" font-size="13.5" fill="#19242d" >food packing medium</text>
+<rect x="1057.0" y="1073.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 1083.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="1096.0" font-size="15" fill="#fff" font-weight="700">Plant by taxonomy</text>
+<text x="1281.0" y="1096.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">246</text>
+<text x="1069.0" y="1127.0" font-size="13.5" fill="#19242d" >citrus family</text>
+<text x="1069.0" y="1148.0" font-size="13.5" fill="#19242d" >gourd/squash family</text>
+<text x="1069.0" y="1169.0" font-size="13.5" fill="#19242d" >brassica species</text>
+<rect x="325.0" y="1073.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 1083.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="1096.0" font-size="15" fill="#fff" font-weight="700">Food datum</text>
+<text x="549.0" y="1096.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">280</text>
+<text x="337.0" y="1127.0" font-size="13.5" fill="#19242d" >label claim</text>
+<text x="337.0" y="1148.0" font-size="13.5" fill="#19242d" >haccp guide food safety term</text>
+<text x="337.0" y="1169.0" font-size="13.5" fill="#19242d" >food product appellation framewo…</text>
+<rect x="1423.0" y="1073.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 1083.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="1096.0" font-size="13" fill="#fff" font-weight="700">Spice or flavor-producing…</text>
+<text x="1647.0" y="1096.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">279</text>
+<text x="1435.0" y="1127.0" font-size="13.5" fill="#19242d" >green or red pepper plant</text>
+<text x="1435.0" y="1148.0" font-size="13.5" fill="#19242d" >cacao plant</text>
+<text x="1435.0" y="1169.0" font-size="13.5" fill="#19242d" >fennel plant</text>
+<text x="46.0" y="1243.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1239.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1243.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1239.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1243.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1243.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1263.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1291.0" font-size="13" fill="#4c5d69" >Source: FoodOn, repository release</text>
+</svg>

@@ -1,6 +1,8 @@
 # FOODON
 
 ![Build Status](https://github.com/FoodOntology/foodon/actions/workflows/qc.yml/badge.svg)
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 # FoodOn Food Ontology
 
 Description: FoodOn, the food ontology, contains vocabulary for naming food materials and their anatomical and taxonomic origins, from raw harvested food to processed food products, for humans and domesticated animals. As an open-source inter-agency supported project, it provides a neutral and ontology-driven standard for government agencies, industry, nonprofits and consumers to name and reference food products and their components throughout the food supply chain. In partnership with other ontologies, the project also explores the semantic bedrock of vocabulary involved in modelling food composition, food processing, nutrition and food related disease.
